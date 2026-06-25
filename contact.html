@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Gimme Green Earth to buy land, sell land, ask about flexible payment options, or request a no-obligation property offer.">
+  <title>Contact | Gimme Green Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contact">Skip to contact form</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+      <a class="brand" href="index.html" aria-label="Gimme Green Earth home">
+        <span class="brand__mark" aria-hidden="true">G</span>
+        <span class="brand__text">
+          <span class="brand__name">Gimme Green Earth</span>
+          <span class="brand__tagline">Land Buying &amp; Selling</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About Us</a></li>
+          <li><a class="site-nav__link is-active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="site-header__phone" href="tel:+15705593484">(570) 559-3484</a>
+        <a class="button button--primary button--small" href="contact.html?type=seller">Sell Your Land</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--contact reveal" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <aside class="contact-aside">
+          <p class="eyebrow">Get In Touch</p>
+          <h1 id="contact-title">Tell Us What You Want To Do With Land</h1>
+          <p>Whether you want a cash offer or details about a listing, we are here with quick support and respectful communication.</p>
+
+          <div class="contact-card">
+            <h2>Call</h2>
+            <a href="tel:+15705593484">(570) 559-3484</a>
+            <p>Speak with a team member about buying land, selling property, or next steps.</p>
+          </div>
+          <div class="contact-card">
+            <h2>Email</h2>
+            <a href="mailto:properties@gimmegreenearth.com">properties@gimmegreenearth.com</a>
+            <p>Send APNs, parcel notes, or buyer questions any time.</p>
+          </div>
+        </aside>
+
+        <div class="contact-panel">
+          <div class="contact-tabs" role="tablist" aria-label="Contact form type">
+            <button class="contact-tabs__button is-active" type="button" role="tab" aria-selected="true" aria-controls="seller-form" id="seller-tab" data-contact-tab="seller">I Want To Sell Land</button>
+            <button class="contact-tabs__button" type="button" role="tab" aria-selected="false" aria-controls="buyer-form" id="buyer-tab" data-contact-tab="buyer">I Want To Buy Land</button>
+          </div>
+
+          <form class="contact-form is-active" id="seller-form" data-form-panel="seller" aria-labelledby="seller-tab">
+            <div class="form-grid">
+              <label for="seller-first-name">First Name *</label>
+              <input id="seller-first-name" name="first_name" type="text" autocomplete="given-name" required>
+
+              <label for="seller-last-name">Last Name *</label>
+              <input id="seller-last-name" name="last_name" type="text" autocomplete="family-name" required>
+
+              <label for="seller-email">Email *</label>
+              <input id="seller-email" name="email" type="email" autocomplete="email" required>
+
+              <label for="seller-phone">Phone *</label>
+              <input id="seller-phone" name="phone" type="tel" autocomplete="tel" required>
+
+              <label for="property-state">Property State (optional)</label>
+              <select id="property-state" name="property_state">
+                <option value="">Select state</option>
+                <option value="Arizona">Arizona</option>
+                <option value="Colorado">Colorado</option>
+                <option value="Florida">Florida</option>
+                <option value="New Mexico">New Mexico</option>
+                <option value="Texas">Texas</option>
+                <option value="Utah">Utah</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <label for="seller-county">County (optional)</label>
+              <input id="seller-county" name="county" type="text">
+
+              <label for="seller-apn">APN / Parcel Number (optional)</label>
+              <input id="seller-apn" name="apn_parcel_number" type="text">
+
+              <label for="seller-acreage">Approximate Acreage (optional)</label>
+              <input id="seller-acreage" name="approximate_acreage" type="text">
+
+              <label for="asking-price">Asking Price (optional)</label>
+              <input id="asking-price" name="asking_price" type="text">
+
+              <label for="seller-source">How did you hear about us?</label>
+              <select id="seller-source" name="referral_source">
+                <option value="">Select one</option>
+                <option value="Search engine">Search engine</option>
+                <option value="Direct mail">Direct mail</option>
+                <option value="Referral">Referral</option>
+                <option value="Social media">Social media</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <label class="form-grid__wide" for="seller-notes">Additional notes</label>
+              <textarea class="form-grid__wide" id="seller-notes" name="additional_notes" rows="5" placeholder="Tell us about access, taxes, title questions, or timing."></textarea>
+            </div>
+            <button class="button button--primary button--full" type="submit">Send My Request</button>
+            <p class="form-message" role="status" aria-live="polite"></p>
+          </form>
+
+          <form class="contact-form" id="buyer-form" data-form-panel="buyer" aria-labelledby="buyer-tab">
+            <div class="form-grid">
+              <label for="buyer-first-name">First Name *</label>
+              <input id="buyer-first-name" name="first_name" type="text" autocomplete="given-name" required>
+
+              <label for="buyer-last-name">Last Name *</label>
+              <input id="buyer-last-name" name="last_name" type="text" autocomplete="family-name" required>
+
+              <label for="buyer-email">Email *</label>
+              <input id="buyer-email" name="email" type="email" autocomplete="email" required>
+
+              <label for="buyer-phone">Phone *</label>
+              <input id="buyer-phone" name="phone" type="tel" autocomplete="tel" required>
+
+              <label class="form-grid__wide" for="preferred-states">Preferred State(s) *</label>
+              <input class="form-grid__wide" id="preferred-states" name="preferred_states" type="text" placeholder="Arizona, Colorado, Texas" required>
+
+              <label for="desired-acreage">Desired Acreage Range *</label>
+              <select id="desired-acreage" name="desired_acreage_range" required>
+                <option value="">Select acreage</option>
+                <option value="Under 1 acre">Under 1 acre</option>
+                <option value="1 to 5 acres">1 to 5 acres</option>
+                <option value="5 to 10 acres">5 to 10 acres</option>
+                <option value="10+ acres">10+ acres</option>
+              </select>
+
+              <label for="budget-range">Budget Range *</label>
+              <select id="budget-range" name="budget_range" required>
+                <option value="">Select budget</option>
+                <option value="Under $7,500">Under $7,500</option>
+                <option value="$7,500 to $15,000">$7,500 to $15,000</option>
+                <option value="$15,000 to $30,000">$15,000 to $30,000</option>
+                <option value="$30,000+">$30,000+</option>
+              </select>
+
+              <fieldset class="radio-group form-grid__wide">
+                <legend>Interested in Flexible Payment Options?</legend>
+                <label><input name="seller_financing_interest" type="radio" value="Yes"> Yes</label>
+                <label><input name="seller_financing_interest" type="radio" value="No"> No</label>
+              </fieldset>
+
+              <label for="purchase-timeline">Timeline to Purchase *</label>
+              <select id="purchase-timeline" name="timeline_to_purchase" required>
+                <option value="">Select timeline</option>
+                <option value="Immediately">Immediately</option>
+                <option value="30 to 60 days">30 to 60 days</option>
+                <option value="3 to 6 months">3 to 6 months</option>
+                <option value="Just researching">Just researching</option>
+              </select>
+
+              <label class="form-grid__wide" for="buyer-notes">Additional notes</label>
+              <textarea class="form-grid__wide" id="buyer-notes" name="additional_notes" rows="5" placeholder="Tell us about location preferences, road access, financing needs, or a parcel you like."></textarea>
+            </div>
+            <button class="button button--primary button--full" type="submit">Send My Request</button>
+            <p class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <section class="footer-cta" aria-labelledby="footer-cta-title">
+        <h2 id="footer-cta-title">Ready to Take the Next Step?</h2>
+        <p>Whether you are looking to buy land or sell property you no longer need, we are here to help you move forward with clarity and confidence.</p>
+        <div class="footer-cta__actions">
+          <a class="button button--primary" href="contact.html">Contact Our Team</a>
+          <a class="button button--secondary button--on-dark" href="about.html">About Us</a>
+        </div>
+      </section>
+
+      <div class="footer-grid">
+        <div>
+          <a class="brand brand--footer" href="index.html" aria-label="Gimme Green Earth home">
+            <span class="brand__mark" aria-hidden="true">G</span>
+            <span class="brand__text">
+              <span class="brand__name">Gimme Green Earth</span>
+              <span class="brand__tagline">Land Buying &amp; Selling</span>
+            </span>
+          </a>
+          <p>Personal, practical land transactions for sellers who want clarity and buyers who want a real path to ownership.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a class="footer-social__link" href="https://www.instagram.com/gimmegreenearth/" target="_blank" rel="noopener noreferrer" aria-label="Visit Gimme Green Earth on Instagram">
+              <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17" cy="7" r="1.2"></circle>
+              </svg>
+            </a>
+            <a class="footer-social__link" href="https://www.facebook.com/p/Gimme-Green-Earth-100093355813886/" target="_blank" rel="noopener noreferrer" aria-label="Visit Gimme Green Earth on Facebook">
+              <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+                <path d="M14 8h3V4h-3c-3 0-5 2-5 5v2H6v4h3v5h4v-5h3l1-4h-4V9c0-.6.4-1 1-1Z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+15705593484">(570) 559-3484</a></li>
+            <li><a href="mailto:properties@gimmegreenearth.com">properties@gimmegreenearth.com</a></li>
+            <li>10810 N. Tatum Blvd. Ste 102-750<br>Phoenix, AZ</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gimme Green Earth, LLC. All rights reserved.</p>
+        <p><a href="privacy-policy.html">Privacy Policy</a> | <a href="terms-conditions.html">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
